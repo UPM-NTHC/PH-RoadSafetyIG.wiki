@@ -96,22 +96,20 @@ Files & locations you should review/add
 Recommended edits to sushi-config.yaml (replace example values)
 ```yaml
 name: PH-RoadSafetyIG
-id: ph-road-safety-ig
-canonical: https://build.fhir.org/ig/UP-Manila-SILab/PH-RoadSafetyIG
-package-id: up-manila-silab.ph-road-safety.ig
+id: example.fhir.ph.roadsafety
+canonical: https://build.fhir.org/ig/UPM-NTHC/PH-RoadSafetyIG
 version: 0.1.0
 status: draft
-publisher: UP Manila SILab
+publisher: UP Manila NTHC
 contact:
   - name: PH Road Safety IG Maintainers
     telecom:
       - type: url
-        value: https://github.com/UP-Manila-SILab/PH-RoadSafetyIG
+        value: https://github.com/UPM-NTHC/PH-RoadSafetyIG
 fhirVersion: 4.0.1
 ```
 Notes:
 - canonical should be the published base URL for the IG (build.fhir.org, GitHub Pages, or your host).
-- package-id must be unique and is used for IG package distribution.
 - fhirVersion should match the FHIR release you intend to target (R4, R5, etc.).
 
 Quick reproduce/build after init

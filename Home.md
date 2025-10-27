@@ -219,6 +219,8 @@ Create issue:
   git checkout {branch name generated}
   ```
 
+![ezgif-3fd3e4f7ee028e](https://github.com/user-attachments/assets/7d62020a-7f9b-4ee6-bbb3-27fe59215214)
+
 
 ### Commit & PR
 

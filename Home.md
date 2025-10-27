@@ -211,10 +211,14 @@ jobs:
 
 ### Branching
 
-- Create a feature branch:
+Create issue:
+- Create branch from Github UI, copy the recommended commands OR
+- run terminal commands
   ```sh
-  git checkout -b feature/my-change
+  git pull origin
+  git checkout {branch name generated}
   ```
+
 
 ### Commit & PR
 
